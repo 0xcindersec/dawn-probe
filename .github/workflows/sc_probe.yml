@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: run sc probe
-        run: python3 sc_probe.py
+        run: cp scout_prev_borrower_sigs.json /tmp/ && mkdir -p /tmp/scout && cp scout_prev_borrower_sigs.json /tmp/scout/ && python3 sc_probe.py
       - name: push data branch
         if: always()
         run: |
