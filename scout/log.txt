@@ -1,0 +1,8 @@
+WROTE acct_protocol_admin_state {'jsonrpc': '2.0', 'result': {'context': {'apiVersion': '4.5.1', 'slot': 484509777}, 'value': {'data': ['GHyu4egec8Cx4S9
+WROTE tx_oracle_nft_update {'jsonrpc': '2.0', 'result': {'blockTime': 1797921873, 'meta': {'computeUnitsConsumed': 20791, 'costUnits': 23034, 'err'
+WROTE tx_oracle_stable_update {'jsonrpc': '2.0', 'result': {'blockTime': 1797922569, 'meta': {'computeUnitsConsumed': 42133, 'costUnits': 45524, 'err'
+WROTE tx_borrower_repay {'jsonrpc': '2.0', 'result': None, 'id': 1}
+FAILED getTransaction {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Invalid param: WrongSize'}, 'id': 1}
+WROTE tx_borrower_x {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Invalid param: WrongSize'}, 'id': 1}
+WROTE tx_borrower_44 {'jsonrpc': '2.0', 'result': {'blockTime': 1797610795, 'meta': {'computeUnitsConsumed': 19331, 'costUnits': 22058, 'err'
+DONE 2026-12-22T07:03:35Z

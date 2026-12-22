@@ -1,0 +1,21 @@
+{
+ "jsonrpc": "2.0",
+ "result": {
+  "context": {
+   "apiVersion": "4.5.1",
+   "slot": 484509777
+  },
+  "value": {
+   "data": [
+    "GHyu4egec8Cx4S9PJsVW2mUeK9xu0BytXH8ow57ZocN259/SswhXuJcz0S4BHuZGBEF2gZeAhxvzFWSEGWsAZm2xk/G6SUMhseEvTybFVtplHivcbtAcrVx/KMOe2aHDduff0rMIV7gA",
+    "base64"
+   ],
+   "executable": false,
+   "lamports": 1621680,
+   "owner": "1oopBoJG58DgkUVKkEzKgyG9dvRmpgeEm1AVjoHkF78",
+   "rentEpoch": 18446744073709551615,
+   "space": 105
+  }
+ },
+ "id": 1
+}
