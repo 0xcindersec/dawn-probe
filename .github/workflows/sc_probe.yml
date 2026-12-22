@@ -11,8 +11,6 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: deps
-        run: pip install --quiet solders
       - name: run sc probe
         run: python3 sc_probe.py
       - name: push data branch
