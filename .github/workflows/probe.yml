@@ -11,14 +11,14 @@ jobs:
     timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
-      - name: run probe2
-        run: python3 probe2.py
+      - name: run probe3
+        run: python3 probe3.py
       - name: push data branch
         run: |
           git config user.email probe@users.noreply.github.com
           git config user.name probe
           git checkout -B probe-data
-          rm -rf out2 && cp -r /tmp/out2 ./out2
-          git add -A out2
-          git commit -m "probe2 data $(date -u +%FT%TZ)" || true
+          rm -rf out3 && cp -r /tmp/out3 ./out3
+          git add -A out3
+          git commit -m "probe3 data $(date -u +%FT%TZ)" || true
           git push -f origin probe-data
