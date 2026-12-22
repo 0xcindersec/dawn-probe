@@ -20,13 +20,12 @@ def get(url, timeout=25):
 RPCS=['https://api.mainnet-beta.solana.com','https://solana-rpc.publicnode.com','https://solana.drpc.org']
 _ri=[0]
 def R(method, params, tries=10):
-    global _ri
     last=None
     for t in range(tries):
-        u=RPCS[(_ri+t)%len(RPCS)]
+        u=RPCS[(_ri[0]+t)%len(RPCS)]
         r=post(u, {'jsonrpc':'2.0','id':1,'method':method,'params':params})
         if 'result' in r:
-            _ri=(_ri+t+1)%len(RPCS); time.sleep(0.7); return r
+            _ri[0]=(_ri[0]+t+1)%len(RPCS); time.sleep(0.7); return r
         last=r; time.sleep(1.2)
     P('FAILED', method, str(last)[:120]); return last
 def dump(name, obj):
