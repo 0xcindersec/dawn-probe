@@ -1,0 +1,1 @@
+{"message":"Validation error in request body, password: Validation error: length [{\"max\": Number(64), \"value\": String(\"x\"), \"min\": Number(8)}]","errors":{"password":[{"code":"length","message":null,"params":{"max":64,"value":"x","min":8}}]}}

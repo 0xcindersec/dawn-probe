@@ -1,0 +1,1016 @@
+### DAWN PROBE2 START 2026-12-22T06:09:53Z
+### A. API public params
+---- nav_hist_nodays -> code=200 size=12496 time=0.79
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"exchange_rate_pct_change_30d":0.9767021087642276,"utilization_rate_pct_change_30d":38.27023150348584,"cumulative_yield_pct_change_30d":74.1924029778242,"apy_pct_change_30d":-2.236454890081708,"items":[{"date":"2026-11-22","net_asset_value":9914051.69,"outstanding_principal":2580282.18,"dry_powder":7300765.62,"interest_profit":33003.88,"interest_accrued":33003.88,"donations":0.0,"capital_basis":9786017.95,"shares_outstanding":9786017.95,"exchange_rate":1.013083333640763,"utilization_rate":0.26026515334501504,"cumulative_yield":126930.26,"apy":0.12260321577796232,"apy_7d":0.1201321943319132},{"date":"2026-11-23","net_asset_value":9921356.12,"outstanding_principal":2780141.14,"dry_powder":710
+
+---- nav_hist_d1 -> code=200 size=1012 time=0.47
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"exchange_rate_pct_change_30d":0.00431565653218293,"utilization_rate_pct_change_30d":-0.004568763643902775,"cumulative_yield_pct_change_30d":0.20618367006660898,"apy_pct_change_30d":-0.002383019588889535,"items":[{"date":"2026-12-21","net_asset_value":10541509.03,"outstanding_principal":3793738.07,"dry_powder":6730037.7,"interest_profit":17733.27,"interest_accrued":17733.27,"donations":0.0,"capital_basis":10305170.32,"shares_outstanding":10305170.32,"exchange_rate":1.0229339936062563,"utilization_rate":0.35988567237881397,"cumulative_yield":220647.93,"apy":0.11986410654843775,"apy_7d":0.12036221406566734},{"date":"2026-12-22","net_asset_value":10541990.67,"outstanding_principal":3793738.07,
+
+---- nav_hist_d365 -> code=200 size=37546 time=0.47
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"exchange_rate_pct_change_30d":2.2978107010220334,"utilization_rate_pct_change_30d":2303103.0032121963,"cumulative_yield_pct_change_30d":null,"apy_pct_change_30d":3835524.0533479764,"items":[{"date":"2026-09-19","net_asset_value":500.0,"outstanding_principal":30.0,"dry_powder":500.0,"interest_profit":0.0,"interest_accrued":0.0,"donations":0.0,"capital_basis":500.0,"shares_outstanding":500.0,"exchange_rate":1.000000032174443,"utilization_rate":0.00001562472910773205,"cumulative_yield":0.0,"apy":3.1249478180395738e-6,"apy_7d":3.1249478180395738e-6},{"date":"2026-09-20","net_asset_value":500.0,"outstanding_principal":30.0,"dry_powder":500.0,"interest_profit":0.0,"interest_accrued":0.0,"donatio
+
+---- nav_hist_neg -> code=400 size=98 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: days: invalid digit found in string"}
+
+---- nav_hist_abc -> code=400 size=98 time=0.22
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: days: invalid digit found in string"}
+
+---- nav_hist_big -> code=400 size=107 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: days: number too large to fit in target type"}
+
+---- nav_hist_0 -> code=422 size=237 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Validation error in request body, days: Validation error: range [{\"max\": Number(3650), \"value\": Number(0), \"min\": Number(1)}]","errors":{"days":[{"code":"range","message":null,"params":{"max":3650,"value":0,"min":1}}]}}
+
+---- nav_eth -> code=400 size=52 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Invalid network: ethereum"}
+
+---- nav_unknown -> code=400 size=51 time=0.18
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Invalid network: unknown"}
+
+---- nav_upper -> code=400 size=50 time=0.18
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Invalid network: SOLANA"}
+
+---- nav_empty -> code=404 size=35 time=0.15
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: Oops! No route found for /vault/nav
+
+---- nav_dot -> code=400 size=46 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Invalid network: .."}
+
+---- nav_trav -> code=400 size=62 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Invalid network: solana/../admin/me"}
+
+---- dry_sol -> code=200 size=21 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"balance":6730064.4}
+
+---- dry_eth -> code=400 size=52 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Invalid network: ethereum"}
+
+---- dry_unknown -> code=400 size=51 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Invalid network: unknown"}
+
+---- wd_state -> code=200 size=1290 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"mode":"instant","withdrawals_paused":false,"withdraw_cap":{"remaining":"987428675726","resets_at":"2026-12-23T00:01:43Z"},"active":true,"config":{"enabled":true,"fee_free_liquidity_bps":1500,"fee_floor_liquidity_bps":1000,"fee_min_bps":10,"fee_max_bps":200},"idle_available":"6729777466672","total_assets":"10541708759608","liquidity_bps":6383,"max_fee_free_principal":"6056556044069","max_instant_principal":"6306229545234","fee_bps_at_max_instant":200,"virtual_price":1.022894608923817,"queue":{"config":{"epochAnchorTs":"1788220800","epochDurationSecs":"2592000","instantBps":0,"maxOpenRequestsPerWallet":5,"maxWithdrawBps":500,"maxWithdrawBpsFloor":100,"minRequestUnits":"1","queueEnabled":true
+
+---- wd_state_net -> code=200 size=1290 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"mode":"instant","withdrawals_paused":false,"withdraw_cap":{"remaining":"987428675726","resets_at":"2026-12-23T00:01:43Z"},"active":true,"config":{"enabled":true,"fee_free_liquidity_bps":1500,"fee_floor_liquidity_bps":1000,"fee_min_bps":10,"fee_max_bps":200},"idle_available":"6729777466672","total_assets":"10541708759608","liquidity_bps":6383,"max_fee_free_principal":"6056556044069","max_instant_principal":"6306229545234","fee_bps_at_max_instant":200,"virtual_price":1.022894608923817,"queue":{"config":{"epochAnchorTs":"1788220800","epochDurationSecs":"2592000","instantBps":0,"maxOpenRequestsPerWallet":5,"maxWithdrawBps":500,"maxWithdrawBpsFloor":100,"minRequestUnits":"1","queueEnabled":true
+
+---- wd_q_nowallet -> code=400 size=85 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: missing field `wallet`"}
+
+---- wd_q_wallet -> code=400 size=85 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: missing field `amount`"}
+
+---- wd_q_full -> code=200 size=399 time=0.42
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"kyc_status":"none","wallet_whitelisted":false,"mode":"instant","quote":{"requested_principal":"1000000","instant_principal":"1000000","queued_principal":"0","fee_bps":0,"fee_principal":"0","liquidity_after_bps":6383},"withdraw_cap":{"remaining":"987428675726","resets_at":"2026-12-23T00:01:43Z"},"over_withdraw_cap":false,"virtual_price":1.022894618753809,"as_of":"2026-12-22T06:09:58.088936455Z"}
+
+---- wd_q_badwallet -> code=422 size=32 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Invalid public key"}
+
+---- wd_q_neg -> code=400 size=74 time=0.18
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: amount must be a positive integer in base units"}
+
+---- wd_q_zero -> code=400 size=74 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: amount must be a positive integer in base units"}
+
+---- wd_q_huge -> code=500 size=47 time=0.34
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"An internal server error occurred"}
+
+---- wd_q_abc -> code=400 size=74 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: amount must be a positive integer in base units"}
+
+---- wd_q_sqli -> code=422 size=32 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Invalid public key"}
+
+---- wd_q_w2 -> code=200 size=399 time=0.42
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"kyc_status":"none","wallet_whitelisted":false,"mode":"instant","quote":{"requested_principal":"1000000","instant_principal":"1000000","queued_principal":"0","fee_bps":0,"fee_principal":"0","liquidity_after_bps":6383},"withdraw_cap":{"remaining":"987428675726","resets_at":"2026-12-23T00:01:43Z"},"over_withdraw_cap":false,"virtual_price":1.022894622685806,"as_of":"2026-12-22T06:09:59.656359223Z"}
+
+---- proj_meta -> code=200 size=794 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"name":"DAWN Deal - 0076-lofty-plum-whirls","symbol":"DAWNDEAL","description":"DAWN USD.infra credit vault deal for 0076-lofty-plum-whirls (SPV 0076).","image":"https://images.cryptorank.io/coins/andrena_dawn1745583654467.png","external_url":"https://infrastructure.finance/projects/d9e9725c-fb56-4852-b476-71ec5d4e2cc7","seller_fee_basis_points":0,"attributes":[{"trait_type":"project_id","value":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7"},{"trait_type":"spv_id","value":"0076"},{"trait_type":"origination_date","value":"2026-10-01"},{"trait_type":"currency","value":"USD.infra"},{"trait_type":"principal_base_units","value":"2180000000000"}],"properties":{"category":"image","files":[{"uri":"https://
+
+---- proj_meta_missing -> code=404 size=31 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Project not found"}
+
+---- proj_meta_bad -> code=400 size=181 time=0.17
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: Invalid URL: Cannot parse `id` with value `doesnotexist`: UUID parsing failed: invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `o` at 2
+
+---- proj_meta_sqli -> code=400 size=179 time=0.16
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: Invalid URL: Cannot parse `id` with value `' OR 1=1--`: UUID parsing failed: invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `'` at 1
+
+---- proj_bld -> code=200 size=2 time=0.20
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: []
+
+---- proj_bld_missing -> code=200 size=2 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: []
+
+---- proj_bld_bad -> code=400 size=189 time=0.15
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: Invalid URL: Cannot parse `project_id` with value `doesnotexist`: UUID parsing failed: invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `o` at 2
+
+---- points_w -> code=200 size=738 time=0.29
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"summary":{"id":"00000000-0000-0000-0000-000000000000","user_wallet":"4rXteUmbxiXvgLqP14eQwtqkLyVNXVCBHnXyLQ9vZkSh","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":0.0,"estimated_tokens":0.0,"updated_at":"2026-12-22T06:10:01.149418582Z"},"estimated_tokens":0.0,"season":{"id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":1,"start_date":"2026-09-22T14:00:00Z","end_date":"2026-12-22T14:00:00Z","total_tokens":15000000,"created_at":"2026-08-11T13:51:46.651124Z"},"current_epoch":{"id":"719b0c4a-81ed-4133-a358-c980c88d9db9","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":13,"multiplier":1.0,"start_date":"2026-12-15T14:00:00Z","end_date":"2026-12-22T14:00:00Z","creat
+
+---- points_w_season -> code=200 size=738 time=0.34
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"summary":{"id":"00000000-0000-0000-0000-000000000000","user_wallet":"4rXteUmbxiXvgLqP14eQwtqkLyVNXVCBHnXyLQ9vZkSh","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":0.0,"estimated_tokens":0.0,"updated_at":"2026-12-22T06:10:01.489142408Z"},"estimated_tokens":0.0,"season":{"id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":1,"start_date":"2026-09-22T14:00:00Z","end_date":"2026-12-22T14:00:00Z","total_tokens":15000000,"created_at":"2026-08-11T13:51:46.651124Z"},"current_epoch":{"id":"719b0c4a-81ed-4133-a358-c980c88d9db9","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":13,"multiplier":1.0,"start_date":"2026-12-15T14:00:00Z","end_date":"2026-12-22T14:00:00Z","creat
+
+---- points_w_s0 -> code=404 size=30 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Season not found"}
+
+---- points_w_s999 -> code=404 size=30 time=0.20
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Season not found"}
+
+---- points_w_sabc -> code=400 size=100 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: season: invalid digit found in string"}
+
+---- points_bad -> code=200 size=704 time=0.29
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"summary":{"id":"00000000-0000-0000-0000-000000000000","user_wallet":"notawallet","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":0.0,"estimated_tokens":0.0,"updated_at":"2026-12-22T06:10:02.349517468Z"},"estimated_tokens":0.0,"season":{"id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":1,"start_date":"2026-09-22T14:00:00Z","end_date":"2026-12-22T14:00:00Z","total_tokens":15000000,"created_at":"2026-08-11T13:51:46.651124Z"},"current_epoch":{"id":"719b0c4a-81ed-4133-a358-c980c88d9db9","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":13,"multiplier":1.0,"start_date":"2026-12-15T14:00:00Z","end_date":"2026-12-22T14:00:00Z","created_at":"2026-09-22T13:53:48.266886
+
+---- lb -> code=200 size=2618 time=0.26
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"entries":[{"id":"83c15075-34b6-4745-9ac7-be4e7595be42","user_wallet":"CBWEXkiSXZ4GkDyAuLHNB3dnRGGYXKoQkrAVcntVBUFo","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":48930279183.36183,"estimated_tokens":0.0,"updated_at":"2026-12-22T05:39:19.301491Z"},{"id":"9213a2ec-508d-4238-bd58-d18629a7c6fa","user_wallet":"GogZzNCMPoB3rhi6xwJeKJKL7Tw3wLwenyeB94dYNZt7","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":10869604098.92565,"estimated_tokens":0.0,"updated_at":"2026-12-22T05:39:19.130133Z"},{"id":"397b90ba-2c79-49f5-82ee-5622e2bdcb7e","user_wallet":"4K8QNLvH1MMrmfcZ8Q9qMtHoe4GLA1yXLuWdVhh6aWB8","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":57
+
+---- lb_l10s1 -> code=200 size=2618 time=0.25
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"entries":[{"id":"83c15075-34b6-4745-9ac7-be4e7595be42","user_wallet":"CBWEXkiSXZ4GkDyAuLHNB3dnRGGYXKoQkrAVcntVBUFo","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":48930279183.36183,"estimated_tokens":0.0,"updated_at":"2026-12-22T05:39:19.301491Z"},{"id":"9213a2ec-508d-4238-bd58-d18629a7c6fa","user_wallet":"GogZzNCMPoB3rhi6xwJeKJKL7Tw3wLwenyeB94dYNZt7","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":10869604098.92565,"estimated_tokens":0.0,"updated_at":"2026-12-22T05:39:19.130133Z"},{"id":"397b90ba-2c79-49f5-82ee-5622e2bdcb7e","user_wallet":"4K8QNLvH1MMrmfcZ8Q9qMtHoe4GLA1yXLuWdVhh6aWB8","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":57
+
+---- lb_lbig -> code=200 size=128585 time=0.54
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"entries":[{"id":"83c15075-34b6-4745-9ac7-be4e7595be42","user_wallet":"CBWEXkiSXZ4GkDyAuLHNB3dnRGGYXKoQkrAVcntVBUFo","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":48930279183.36183,"estimated_tokens":0.0,"updated_at":"2026-12-22T05:39:19.301491Z"},{"id":"9213a2ec-508d-4238-bd58-d18629a7c6fa","user_wallet":"GogZzNCMPoB3rhi6xwJeKJKL7Tw3wLwenyeB94dYNZt7","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":10869604098.92565,"estimated_tokens":0.0,"updated_at":"2026-12-22T05:39:19.130133Z"},{"id":"397b90ba-2c79-49f5-82ee-5622e2bdcb7e","user_wallet":"4K8QNLvH1MMrmfcZ8Q9qMtHoe4GLA1yXLuWdVhh6aWB8","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":57
+
+---- lb_lneg -> code=200 size=311 time=0.27
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"entries":[{"id":"83c15075-34b6-4745-9ac7-be4e7595be42","user_wallet":"CBWEXkiSXZ4GkDyAuLHNB3dnRGGYXKoQkrAVcntVBUFo","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","total_points":48930279183.36183,"estimated_tokens":0.0,"updated_at":"2026-12-22T05:39:19.301491Z"}],"season_total_points":197337048935.22775}
+
+---- lb_labc -> code=400 size=99 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: limit: invalid digit found in string"}
+
+---- lb_s0 -> code=404 size=30 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Season not found"}
+
+---- rank_w -> code=200 size=88 time=0.23
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"wallet":"4rXteUmbxiXvgLqP14eQwtqkLyVNXVCBHnXyLQ9vZkSh","rank":null,"total_points":0.0}
+
+---- rank_bad -> code=200 size=54 time=0.25
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"wallet":"notawallet","rank":null,"total_points":0.0}
+
+---- season_cur -> code=200 size=3572 time=0.24
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"season":{"id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":1,"start_date":"2026-09-22T14:00:00Z","end_date":"2026-12-22T14:00:00Z","total_tokens":15000000,"created_at":"2026-08-11T13:51:46.651124Z"},"current_epoch":{"id":"719b0c4a-81ed-4133-a358-c980c88d9db9","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":13,"multiplier":1.0,"start_date":"2026-12-15T14:00:00Z","end_date":"2026-12-22T14:00:00Z","created_at":"2026-09-22T13:53:48.266886Z"},"epochs":[{"id":"acc1e58c-222b-489c-aae0-a10c9230999f","season_id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":1,"multiplier":3.0,"start_date":"2026-09-22T14:00:00Z","end_date":"2026-09-29T14:00:00Z","created_at":"2026-09-22T13:53:48.266
+
+---- seasons -> code=200 size=233 time=0.22
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"seasons":[{"id":"5ecda0ac-483e-4961-b5c6-339614dc8b52","number":1,"start_date":"2026-09-22T14:00:00Z","end_date":"2026-12-22T14:00:00Z","total_tokens":15000000,"created_at":"2026-08-11T13:51:46.651124Z"}],"current_season_number":1}
+
+---- sdn -> code=200 size=5990 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"publish_date":"12/18/2026","count":4,"addresses":["42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi","6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U","Fc1EwQUZyTEagaDvA1utHXCcZNyG1x2PLt2DfNu1cJdH","FuCC7GoYwt5TsNTjWL23Xx9UKCvC18chjMEFPL3vJDCC"],"evm_count":127,"evm_addresses":["0x0330070fd38ec3bb94f58fa55d40368271e9e54a","0x038989cbb1710c72b9920dc4fa529158f463e72c","0x04dba1194ee10112fe6c3207c0687def0e78bacf","0x08723392ed15743cc38513c4925f5e6be5c17243","0x08b2efdcdb8822efe5ad0eae55517cf5dc544251","0x0931ca4d13bb4ba75d9b7132ab690265d749a5e7","0x098b716b8aaf21512996dc57eb0615e2383e2f96","0x0ee5067b06776a89ccc7dc8ee369984ad7db5e06","0x12de548f79a50d2bd05481c8515c1ef5183666a9","0x12ea80238c7d805d00
+
+---- backing -> code=200 size=2524 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   cache-control: public, max-age=60
+   body: {"stale":false,"age_secs":446,"as_of":1797919359,"usdinfra":{"chain":"solana","mint":"dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL","decimals":6,"supply":86358181.094666,"supply_raw":"86358181094666","read_at":1797919357},"extension_vault":{"chain":"solana","m_mint":"mzerojk9tg56ebsrEAhfkyc9VgKjTW2zDqp6C5mhjzH","token_account":"3rtUvF3XSMPTLw1pPLgeanfCu4T9YML8Vm1nMRRHagWd","decimals":6,"m_balance":86362120.531636,"m_balance_raw":"86362120531636","m_principal_raw":"78192275391161","coverage_ratio":1.000045617414819,"excess_m":3939.4369699954987,"read_at":1797919357},"m0":{"chain":"ethereum","minter_gateway":"0xf7f9638cb444d65e5a40bf5ff98ebe4ff319f04e","decimals":6,"total_owed_m":261479462.2657
+
+---- kyc_status_w -> code=200 size=57 time=0.20
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"status":"none","level":null,"instant_withdrawal":false}
+
+---- kyc_status_none -> code=400 size=85 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: missing field `wallet`"}
+
+---- kyc_status_bad -> code=422 size=32 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Invalid public key"}
+
+---- project_all -> code=401 size=26 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- project_cap -> code=200 size=164 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"project_type":"INTERNET_BUILD_OUT","total_deployed":3793738.065051,"project_count":47},{"project_type":"ISP_ACQUISITION","total_deployed":0.0,"project_count":1}]
+
+---- admin_me_noauth -> code=401 size=26 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- admin_me_nulltok -> code=401 size=26 time=0.18
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- admin_logout -> code=200 size=15 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   set-cookie: infrafi_refresh_token=; HttpOnly; SameSite=Lax; Secure; Path=/admin; Max-Age=0
+   body: {"status":"ok"}
+
+### B. Auth-header confusion on admin routes
+---- adm_tok_empty -> code=401 size=26 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- adm_tok_null -> code=401 size=26 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- adm_tok_undef -> code=401 size=26 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- adm_tok_bearer -> code=401 size=26 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- adm_tok_jwt_none -> code=401 size=26 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- adm_tok_arbitrary -> code=401 size=26 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+### C. /admin/login probes
+---- login_empty -> code=400 size=125 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize the JSON body into the target type: missing field `email` at line 1 column 2"}
+
+---- login_email_only -> code=400 size=129 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize the JSON body into the target type: missing field `password` at line 1 column 26"}
+
+---- login_bad -> code=401 size=26 time=0.32
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- login_sqli1 -> code=422 size=249 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Validation error in request body, password: Validation error: length [{\"max\": Number(64), \"value\": String(\"x\"), \"min\": Number(8)}]","errors":{"password":[{"code":"length","message":null,"params":{"max":64,"value":"x","min":8}}]}}
+
+---- login_sqli2 -> code=422 size=249 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Validation error in request body, password: Validation error: length [{\"max\": Number(64), \"value\": String(\"x\"), \"min\": Number(8)}]","errors":{"password":[{"code":"length","message":null,"params":{"max":64,"value":"x","min":8}}]}}
+
+---- login_noemail -> code=422 size=249 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Validation error in request body, password: Validation error: length [{\"max\": Number(64), \"value\": String(\"x\"), \"min\": Number(8)}]","errors":{"password":[{"code":"length","message":null,"params":{"max":64,"value":"x","min":8}}]}}
+
+---- login_form -> code=400 size=81 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Expected request with `Content-Type: application/json`"}
+
+### D. CORS origin tests
+---- cors_app -> code=200 size=15748 time=0.20
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-origin: https://app.infrastructure.finance
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional IS
+
+---- cors_app_suffix -> code=200 size=15748 time=0.21
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional IS
+
+---- cors_prefix -> code=200 size=15748 time=0.19
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional IS
+
+---- cors_null -> code=200 size=15748 time=0.23
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional IS
+
+---- cors_localhost -> code=200 size=15748 time=0.21
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional IS
+
+---- cors_evil -> code=200 size=15748 time=0.22
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional IS
+
+---- cors_opt_admin -> code=200 size=0 time=0.18
+   server: cloudflare
+   access-control-allow-credentials: true
+   access-control-allow-methods: GET,POST,PUT,DELETE
+   access-control-allow-headers: content-type,authorization,x-auth-token,x-totp-code,idempotency-key
+   vary: origin, access-control-request-method, access-control-request-headers
+   allow: GET,HEAD
+
+### E. KYC POST probes
+---- kyc_challenge_empty -> code=400 size=126 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize the JSON body into the target type: missing field `wallet` at line 1 column 2"}
+
+---- kyc_challenge_w -> code=200 size=356 time=0.21
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"nonce":"37eca469856744b191a07f69a4d421c7","message":"https://app.infrastructure.finance asks you to prove you own this wallet to verify it for instant withdrawals.\n\nWallet: 4rXteUmbxiXvgLqP14eQwtqkLyVNXVCBHnXyLQ9vZkSh\nNonce: 37eca469856744b191a07f69a4d421c7\nExpires: 2026-12-22T06:15:10.727871555+00:00","expires_at":"2026-12-22T06:15:10.727871555Z"}
+
+---- kyc_challenge_bad -> code=422 size=32 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Invalid public key"}
+
+---- kyc_challenge_extra -> code=200 size=356 time=0.24
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"nonce":"334db49befb144719158c10a7867c017","message":"https://app.infrastructure.finance asks you to prove you own this wallet to verify it for instant withdrawals.\n\nWallet: 4rXteUmbxiXvgLqP14eQwtqkLyVNXVCBHnXyLQ9vZkSh\nNonce: 334db49befb144719158c10a7867c017\nExpires: 2026-12-22T06:15:11.122713251+00:00","expires_at":"2026-12-22T06:15:11.122713251Z"}
+
+---- kyc_session_empty -> code=400 size=126 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize the JSON body into the target type: missing field `wallet` at line 1 column 2"}
+
+---- kyc_session_bad -> code=400 size=126 time=0.15
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize the JSON body into the target type: missing field `level` at line 1 column 14"}
+
+### F. APP /api/infrafi proxy probes
+---- px_health -> code=200 size=2 time=0.44
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: OK
+
+---- px_root -> code=200 size=59 time=0.35
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"endpoint":"api.infrastructure.finance","version":"1.0.8"}
+
+---- px_project -> code=200 size=15748 time=0.21
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional ISP acquisition with an accretive and profitable operating model.","types":["ISP_ACQUISITION"],"status":"DUE_DILIGENCE","state":null,"country":null,"launch_date":"2026-10-01","notes":null,"planned_principal":1300000.0,"created_at":"2026-09-30T18:47:48.454587Z"},{"id":"8ee15173-b7c1
+
+---- px_openapi -> code=200 size=33930 time=0.40
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"components":{"securitySchemes":{"adminToken":{"description":"Admin JWT. A full-scope session token for the API proper; an enroll/MFA-scoped challenge token for the 2FA-flow endpoints.","in":"header","name":"x-auth-token","type":"apiKey"},"refreshCookie":{"description":"HttpOnly refresh-token cookie; its possession is the credential.","in":"cookie","name":"infrafi_refresh_token","type":"apiKey"},
+
+---- px_kyc -> code=200 size=57 time=0.21
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"status":"none","level":null,"instant_withdrawal":false}
+
+---- px_kyc_none -> code=400 size=85 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Bad request: Failed to deserialize query string: missing field `wallet`"}
+
+---- px_wdq -> code=200 size=398 time=0.57
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"kyc_status":"none","wallet_whitelisted":false,"mode":"instant","quote":{"requested_principal":"1000000","instant_principal":"1000000","queued_principal":"0","fee_bps":0,"fee_principal":"0","liquidity_after_bps":6383},"withdraw_cap":{"remaining":"987428675726","resets_at":"2026-12-23T00:01:43Z"},"over_withdraw_cap":false,"virtual_price":1.02289465020959,"as_of":"2026-12-22T06:10:13.790401615Z"}
+
+---- px_wdstate -> code=200 size=1289 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"mode":"instant","withdrawals_paused":false,"withdraw_cap":{"remaining":"987428675726","resets_at":"2026-12-23T00:01:43Z"},"active":true,"config":{"enabled":true,"fee_free_liquidity_bps":1500,"fee_floor_liquidity_bps":1000,"fee_min_bps":10,"fee_max_bps":200},"idle_available":"6729777466660","total_assets":"10541709189351","liquidity_bps":6383,"max_fee_free_principal":"6056555968159","max_instant_
+
+---- px_nav -> code=200 size=791 time=0.63
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"vault_id":"4877b7d9-c719-5465-958e-f6deb1305e1b","vault_name":"DAWN sUSD.infra Vault","snapshot_date":"2026-12-22T06:10:14.571471923Z","net_asset_value":"1.0229786717635185","net_asset_value_raw":"10541996.15","exchange_rate":"1.0229786717635185","utilization_rate":"0.3598690429595271","cumulative_yield":"221108.35","cumulative_yield_per_second":"0.02046454099745286","apy":"0.11986121916087368",
+
+---- px_navhist -> code=200 size=3386 time=0.34
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"exchange_rate_pct_change_30d":0.11998355425490954,"utilization_rate_pct_change_30d":-6.404576210884586,"cumulative_yield_pct_change_30d":5.88143884638522,"apy_pct_change_30d":-1.5902707435985148,"items":[{"date":"2026-12-15","net_asset_value":9687424.87,"outstanding_principal":3724761.31,"dry_powder":5954949.99,"interest_profit":7713.57,"interest_accrued":7713.57,"donations":0.0,"capital_basis":
+
+---- px_admin -> code=401 size=26 time=0.16
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- px_admin_me -> code=401 size=26 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- px_trav1 -> code=404 size=31920 time=0.20
+   server: cloudflare
+   content-type: text/html; charset=utf-8
+   vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+   cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+   body: <!DOCTYPE html><html lang="en" class="dark"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-light.0py0j76ga9mjg.png&amp;w=750&amp;q=75 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-light.0py0j76ga9mjg.png&amp;w=1920&amp;q=75 2x"/><link rel="stylesh
+
+---- px_trav2 -> code=404 size=31920 time=0.21
+   server: cloudflare
+   content-type: text/html; charset=utf-8
+   vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+   cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+   body: <!DOCTYPE html><html lang="en" class="dark"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-light.0py0j76ga9mjg.png&amp;w=750&amp;q=75 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-light.0py0j76ga9mjg.png&amp;w=1920&amp;q=75 2x"/><link rel="stylesh
+
+---- px_trav3 -> code=404 size=45 time=0.16
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: Oops! No route found for /..%2fadmin%2fadmins
+
+---- px_dslash -> code=401 size=26 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- px_abs -> code=404 size=43 time=0.34
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: Oops! No route found for /http:/example.com
+
+---- px_evilpath -> code=200 size=15748 time=0.22
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: [{"id":"d9e9725c-fb56-4852-b476-71ec5d4e2cc7","spv_id":"0076","name":"0076-lofty-plum-whirls","description":"Regional ISP acquisition with an accretive and profitable operating model.","types":["ISP_ACQUISITION"],"status":"DUE_DILIGENCE","state":null,"country":null,"launch_date":"2026-10-01","notes":null,"planned_principal":1300000.0,"created_at":"2026-09-30T18:47:48.454587Z"},{"id":"8ee15173-b7c1
+
+---- px_post_kyc -> code=200 size=356 time=0.22
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"nonce":"a43eb40fec3c4800a62967659652faae","message":"https://app.infrastructure.finance asks you to prove you own this wallet to verify it for instant withdrawals.\n\nWallet: 4rXteUmbxiXvgLqP14eQwtqkLyVNXVCBHnXyLQ9vZkSh\nNonce: a43eb40fec3c4800a62967659652faae\nExpires: 2026-12-22T06:15:16.787120747+00:00","expires_at":"2026-12-22T06:15:16.787120747Z"}
+
+---- px_post_login -> code=422 size=257 time=0.20
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Validation error in request body, password: Validation error: length [{\"value\": String(\"wrong\"), \"min\": Number(8), \"max\": Number(64)}]","errors":{"password":[{"code":"length","message":null,"params":{"value":"wrong","min":8,"max":64}}]}}
+
+### G. APP static extras
+---- app_map1 -> code=404 size=9 time=0.15
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   vary: Accept-Encoding
+   cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+   body: Not Found
+
+---- app_map2 -> code=404 size=9 time=0.15
+   server: cloudflare
+   content-type: text/plain; charset=utf-8
+   vary: Accept-Encoding
+   cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+   body: Not Found
+
+---- app_sec -> code=404 size=31924 time=0.18
+   server: cloudflare
+   content-type: text/html; charset=utf-8
+   vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+   cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+   body: <!DOCTYPE html><html lang="en" class="dark"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/_next/image?u
+
+---- app_docs -> code=404 size=31900 time=0.20
+   server: cloudflare
+   content-type: text/html; charset=utf-8
+   vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+   cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+   body: <!DOCTYPE html><html lang="en" class="dark"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/_next/image?u
+
+### H. API method override
+---- override1 -> code=401 size=26 time=0.17
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+   body: {"message":"Unauthorized"}
+
+---- api_head -> code=200 size=0 time=0.18
+   server: cloudflare
+   content-type: application/json
+   access-control-allow-credentials: true
+   vary: origin, access-control-request-method, access-control-request-headers
+   x-ratelimit-limit: 40
+   x-ratelimit-remaining: 39
+
+### DAWN PROBE2 DONE

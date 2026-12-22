@@ -1,0 +1,1 @@
+{"message":"Validation error in request body, days: Validation error: range [{\"max\": Number(3650), \"value\": Number(0), \"min\": Number(1)}]","errors":{"days":[{"code":"range","message":null,"params":{"max":3650,"value":0,"min":1}}]}}

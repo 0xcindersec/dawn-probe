@@ -1,0 +1,1 @@
+{"message":"Bad request: Failed to deserialize the JSON body into the target type: missing field `password` at line 1 column 26"}
