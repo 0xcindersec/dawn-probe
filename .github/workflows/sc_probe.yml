@@ -14,6 +14,7 @@ jobs:
       - name: run sc probe
         run: python3 sc_probe.py
       - name: push data branch
+        if: always()
         run: |
           git config user.email probe@users.noreply.github.com
           git config user.name probe
