@@ -77,3 +77,4 @@ for nm,ad in [('new','0x8b7eA48F5F528F5bCf256f75623dA98152Ec95f3'),('old','0x15a
         code,body=get(u); P('SOURCIFY2',nm,code,len(body),body[:160])
         if code==200: open(OUT+'/sourcify_'+nm+'.json','wb').write(body); break
 P('DONE', time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
+# trigger 1797920763
