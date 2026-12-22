@@ -1,0 +1,26 @@
+name: sc-probe
+on:
+  push:
+    branches: [sc-w2]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scprobe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: pip install --quiet solders
+      - name: run sc probe
+        run: python3 sc_probe.py
+      - name: push data branch
+        run: |
+          git config user.email probe@users.noreply.github.com
+          git config user.name probe
+          git checkout -B sc-probe-data
+          rm -rf scout && cp -r /tmp/scout ./scout
+          git add -A scout
+          git commit -m "sc probe data $(date -u +%FT%TZ)" || true
+          git push -f origin sc-probe-data
