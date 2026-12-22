@@ -20,24 +20,17 @@ def R(method, params, tries=12):
         u=RPCS[(_ri[0]+t)%len(RPCS)]
         r=post(u, {'jsonrpc':'2.0','id':1,'method':method,'params':params})
         if 'result' in r:
-            _ri[0]=(_ri[0]+t+1)%len(RPCS); time.sleep(0.9); return r
-        last=r; time.sleep(1.4)
-    P('FAILED', method, str(last)[:160]); return last
+            _ri[0]=(_ri[0]+t+1)%len(RPCS); time.sleep(0.8); return r
+        last=r; time.sleep(1.3)
+    P('FAILED', method, str(last)[:140]); return last
 def dump(name, obj):
     with open(OUT+'/'+name,'w') as f: json.dump(obj,f,indent=1)
-    P('WROTE', name, str(obj)[:160])
-O1='E22Z2nKBdA3RpJhM8G2mB35zFA95Qdbs3WGbMNxFhmuH'; O2='H84M3es89eLfGRDhUFxo7xgTQmhzAx4h2oBexU7WNiGN'; PYTH='Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX'
-MGR='dmgrEuRb9xTckiafn3wpNHNhKq1uqRwPunnZEGCLP1N'
-for nm,pk in [('oracle_stable',O1),('oracle_nft',O2),('oracle_pyth',PYTH)]:
-    dump('acct_'+nm, R('getAccountInfo',[pk,{'encoding':'jsonParsed'}]))
-    dump('acct_'+nm+'_b64', R('getAccountInfo',[pk,{'encoding':'base64'}]))
-    dump('sigs_'+nm, R('getSignaturesForAddress',[pk,{'limit':12}]))
-dump('acct_manager2', R('getAccountInfo',[MGR,{'encoding':'jsonParsed'}]))
-dump('sigs_manager2', R('getSignaturesForAddress',[MGR,{'limit':12}]))
-try:
-    sb=json.loads(open('/tmp/scout/scout_prev_borrower_sigs.json').read())
-except Exception:
-    sb=[]
-for i,s in enumerate(sb[:3]):
-    dump('bortx_%d'%i, R('getTransaction',[s['signature'],{'maxSupportedTransactionVersion':1,'encoding':'jsonParsed'}]))
+    P('WROTE', name, str(obj)[:120])
+PAS='HcgXEnEsgvGowVnSjMmrzSewdx9yGvfXixiuMJPhyW2z'
+dump('acct_protocol_admin_state', R('getAccountInfo',[PAS,{'encoding':'base64'}]))
+dump('tx_oracle_nft_update', R('getTransaction',['3DnBmapb9r7i6cbYixnQKsWELU2vpDcDgWEujSC3cHspxACjBvVt3hYurupUPMpoDH4NovWAf2TB9SNuCJPZhBDe',{'maxSupportedTransactionVersion':1,'encoding':'jsonParsed'}]))
+dump('tx_oracle_stable_update', R('getTransaction',['SKE9uxvWRqYyexExULfh8Jnz31uYTMnbEGQENnhgU2dAwqScptHv8DGmzuubBRz9dqrsSY2x9ACBAAMZwadsFuV',{'maxSupportedTransactionVersion':1,'encoding':'jsonParsed'}]))
+dump('tx_borrower_repay', R('getTransaction',['fDd684W9goTZX2DAhJtLb2H3L6ZsHQsPWJFKB7sA3mKmyEKLZVYpRS66NC3HiQB72XUVp2WeadRMuU4Ufn3HD3f',{'maxSupportedTransactionVersion':1,'encoding':'jsonParsed'}]))
+dump('tx_borrower_x', R('getTransaction',['X3Vus9UEPaShSh',{'maxSupportedTransactionVersion':1,'encoding':'jsonParsed'}]))
+dump('tx_borrower_44', R('getTransaction',['44tWGzHahXhSNpvgbkja2CL2eddd6rSLbbkb5NXfo33iQ2HmdYDvb9TuDZU41ZaQWLpQJz7vkxnPRAZf2rYzUSRo',{'maxSupportedTransactionVersion':1,'encoding':'jsonParsed'}]))
 P('DONE', time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
